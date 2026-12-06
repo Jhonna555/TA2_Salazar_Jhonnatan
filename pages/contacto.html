@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <!-- =====================================================
+         INFORMACIÓN BÁSICA DE LA PÁGINA
+    ====================================================== -->
+  <meta charset="UTF-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Santa Clara Gardens: rosas Ecuatorianas premium, catálogo, ofertas y atención al cliente." name="description"/>
+  <meta content="Jhonnatan Salazar" name="author"/>
+  <title>
+   Contacto | Santa Clara Gardens
+  </title>
+  <link href="../images/isotipo.svg" rel="icon" type="image/svg+xml"/>
+  <link href="../css/styles.css" rel="stylesheet"/>
+  <link href="../css/responsive.css" rel="stylesheet"/>
+  <link rel="icon" type="image/svg+xml" href="/images/isotipo.svg">
+ </head>
+ <body>
+  <!-- =====================================================
+         ENCABEZADO Y NAVEGACIÓN
+    ====================================================== -->
+  <header class="main-header" id="mainHeader">
+   <div class="container header-container">
+    <a aria-label="Ir al inicio de Santa Clara Gardens" class="logo" href="../index.html">
+     <img alt="Logotipo de Santa Clara Gardens" height="58" src="../images/isotipo.svg" width="58"/>
+     <span>
+      Santa Clara
+      <small>
+       GARDENS
+      </small>
+     </span>
+    </a>
+    <button aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú de navegación" class="menu-toggle" id="menuToggle" type="button">
+     <span></span>
+     <span></span>
+     <span></span>
+    </button>
+    <nav aria-label="Navegación principal" class="main-nav" id="mainNav">
+     <ul>
+      <li>
+       <a href="../index.html">
+        Home
+       </a>
+      </li>
+      <li>
+       <a href="../pages/empresa.html">
+        Empresa
+       </a>
+      </li>
+      <li>
+       <a href="../pages/productos.html">
+        Productos
+       </a>
+      </li>
+      <li>
+       <a href="../pages/oferta.html">
+        Oferta del mes
+       </a>
+      </li>
+      <li>
+       <a href="../pages/localizacion.html">
+        Localización
+       </a>
+      </li>
+      <li>
+       <a aria-current="page" class="active" href="../pages/contacto.html">
+        Contacto
+       </a>
+      </li>
+      <li>
+       <a href="../pages/noticias.html">
+        Noticias
+       </a>
+      </li>
+      <li>
+        <a href="../pages/clima.html">
+        Clima
+        </a>
+    </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <!-- =====================================================
+         CONTENIDO PRINCIPAL
+    ====================================================== -->
+  <main id="contenido">
+   <section class="page-hero">
+    <div class="container">
+     <p class="eyebrow">
+      Hablemos
+     </p>
+     <h1>
+      Contacto
+     </h1>
+     <p>
+      Cuéntanos qué variedad buscas o solicita información comercial.
+     </p>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container split contact-layout">
+     <div>
+      <p class="section-label">
+       Atención al cliente
+      </p>
+      <h2>
+       Estamos para ayudarte
+      </h2>
+      <p>
+       Ubicación: Tupigachi, Pedro Moncayo, Ecuador.
+      </p>
+     </div>
+     
+    <form class="contact-form" id="formContacto"
+          method="post" action="/api/contacto" novalidate>
+
+        <label for="nombre">
+            Nombre completo
+            <span aria-hidden="true">*</span>
+        </label>
+
+        <input
+            type="text"
+            autocomplete="name"
+            id="nombre"
+            name="nombre"
+            maxlength="100"
+            minlength="3"
+            required
+        />
+
+        <label for="correo">
+            Correo electrónico
+            <span aria-hidden="true">*</span>
+        </label>
+
+        <input
+            type="email"
+            autocomplete="email"
+            id="correo"
+            name="email"
+            maxlength="160"
+            required
+        />
+
+        <label for="mensaje">
+            Mensaje
+            <span aria-hidden="true">*</span>
+        </label>
+
+        <textarea
+            id="mensaje"
+            name="mensaje"
+            maxlength="2000"
+            minlength="10"
+            rows="5"
+            required
+        ></textarea>
+
+        <button class="btn btn-dark"
+                id="btnGuardar"
+                type="submit">
+            Guardar
+        </button>
+
+        <p aria-live="polite"
+          id="estadoContacto"
+          role="status"></p>
+
+    </form>
+
+    </div>
+   </section>
+  </main>
+  <!-- =====================================================
+         PIE DE PÁGINA
+    ====================================================== -->
+  <footer class="site-footer">
+   <div class="container footer-grid">
+    <div>
+     <strong>
+      Santa Clara Gardens
+     </strong>
+     <p>
+      Rosas Ecuatorianas cultivadas con dedicación, calidad y confianza.
+     </p>
+    </div>
+    <div>
+     <strong>
+      Ubicación
+     </strong>
+     <p>
+      Tupigachi, Pedro Moncayo, Ecuador.
+     </p>
+    </div>
+    <div>
+     <strong>
+      Explora
+     </strong>
+     <p>
+      <a href="../pages/productos.html">
+       Catálogo
+      </a>
+      ·
+      <a href="../pages/contacto.html">
+       Contacto
+      </a>
+     </p>
+    </div>
+   </div>
+   <div class="footer-bottom">
+    ©
+    <span id="currentYear"></span>
+    Santa Clara Gardens · Proyecto académico de Jhonnatan Salazar.
+   </div>
+  </footer>
+  <button aria-label="Volver arriba" class="back-to-top" id="backToTop">
+   ↑
+  </button>
+  <script src="../js/jquery.min.js"></script>
+  <script src="../js/datos.js"></script>
+  <script src="../js/main.js"></script>
+ </body>
+</html>

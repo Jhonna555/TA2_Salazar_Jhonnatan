@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <!-- =====================================================
+         INFORMACIÓN BÁSICA DE LA PÁGINA
+    ====================================================== -->
+  <meta charset="UTF-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Santa Clara Gardens: rosas Ecuatorianas premium, catálogo, ofertas y atención al cliente." name="description"/>
+  <meta content="Jhonnatan Salazar" name="author"/>
+  <title>
+   Noticias | Santa Clara Gardens
+  </title>
+  <link href="../images/isotipo.svg" rel="icon" type="image/svg+xml"/>
+  <link href="../css/styles.css" rel="stylesheet"/>
+  <link href="../css/responsive.css" rel="stylesheet"/>
+  <link rel="icon" type="image/svg+xml" href="/images/isotipo.svg">
+ </head>
+ <body>
+  <!-- =====================================================
+         ENCABEZADO Y NAVEGACIÓN
+    ====================================================== -->
+  <header class="main-header" id="mainHeader">
+   <div class="container header-container">
+    <a aria-label="Ir al inicio de Santa Clara Gardens" class="logo" href="../index.html">
+     <img alt="Logotipo de Santa Clara Gardens" height="58" src="../images/isotipo.svg" width="58"/>
+     <span>
+      Santa Clara
+      <small>
+       GARDENS
+      </small>
+     </span>
+    </a>
+    <button aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú de navegación" class="menu-toggle" id="menuToggle" type="button">
+     <span></span>
+     <span></span>
+     <span></span>
+    </button>
+    <nav aria-label="Navegación principal" class="main-nav" id="mainNav">
+     <ul>
+      <li>
+       <a href="../index.html">
+        Home
+       </a>
+      </li>
+      <li>
+       <a href="../pages/empresa.html">
+        Empresa
+       </a>
+      </li>
+      <li>
+       <a href="../pages/productos.html">
+        Productos
+       </a>
+      </li>
+      <li>
+       <a href="../pages/oferta.html">
+        Oferta del mes
+       </a>
+      </li>
+      <li>
+       <a href="../pages/localizacion.html">
+        Localización
+       </a>
+      </li>
+      <li>
+       <a href="../pages/contacto.html">
+        Contacto
+       </a>
+      </li>
+      <li>
+       <a aria-current="page" class="active" href="../pages/noticias.html">
+        Noticias
+       </a>
+      </li>
+      <li>
+        <a href="../pages/clima.html">
+        Clima
+        </a>
+    </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <!-- =====================================================
+         CONTENIDO PRINCIPAL
+    ====================================================== -->
+  <main id="contenido">
+   <section class="page-hero">
+    <div class="container">
+     <p class="eyebrow">
+      Novedades
+     </p>
+     <h1>
+      Noticias
+     </h1>
+     <p>
+      Notas informativas de demostración sobre el mundo de las rosas.
+     </p>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container">
+     <p class="note">
+      Las siguientes notas son contenido de ejemplo elaborado para este trabajo académico; no representan comunicados reales de la empresa.
+     </p>
+     <div class="three-columns" id="listaNoticias">
+      <article class="info-card">
+       <p class="section-label">
+        Cultivo
+       </p>
+       <h2>
+        El cuidado detrás de cada rosa
+       </h2>
+       <p>
+        La planificación del cultivo y la selección visual contribuyen a mantener una presentación consistente.
+       </p>
+       <button aria-expanded="false" class="text-link noticia-toggle" type="button">
+        Leer más →
+       </button>
+       <p class="extra-noticia" hidden="">
+        El manejo cuidadoso después del corte también ayuda a preservar la presentación del producto durante su preparación.
+       </p>
+      </article>
+      <article class="info-card">
+       <p class="section-label">
+        Variedades
+       </p>
+       <h2>
+        Colores para cada ocasión
+       </h2>
+       <p>
+        Las rosas rojas, blancas, amarillas y bicolores permiten composiciones muy distintas.
+       </p>
+       <button aria-expanded="false" class="text-link noticia-toggle" type="button">
+        Leer más →
+       </button>
+       <p class="extra-noticia" hidden="">
+        El catálogo permite comparar nombres y colores mediante un filtro interactivo desarrollado con jQuery.
+       </p>
+      </article>
+      <article class="info-card">
+       <p class="section-label">
+        Servicio
+       </p>
+       <h2>
+        La importancia de la confianza
+       </h2>
+       <p>
+        La comunicación clara entre productor y cliente es parte esencial de una buena experiencia.
+       </p>
+       <button aria-expanded="false" class="text-link noticia-toggle" type="button">
+        Leer más →
+       </button>
+       <p class="extra-noticia" hidden="">
+        La consistencia y la atención son pilares del enfoque comercial planteado en este proyecto.
+       </p>
+      </article>
+     </div>
+    </div>
+   </section>
+  </main>
+  <!-- =====================================================
+         PIE DE PÁGINA
+    ====================================================== -->
+  <footer class="site-footer">
+   <div class="container footer-grid">
+    <div>
+     <strong>
+      Santa Clara Gardens
+     </strong>
+     <p>
+      Rosas Ecuatorianas cultivadas con dedicación, calidad y confianza.
+     </p>
+    </div>
+    <div>
+     <strong>
+      Ubicación
+     </strong>
+     <p>
+      Tupigachi, Pedro Moncayo, Ecuador.
+     </p>
+    </div>
+    <div>
+     <strong>
+      Explora
+     </strong>
+     <p>
+      <a href="../pages/productos.html">
+       Catálogo
+      </a>
+      ·
+      <a href="../pages/contacto.html">
+       Contacto
+      </a>
+     </p>
+    </div>
+   </div>
+   <div class="footer-bottom">
+    ©
+    <span id="currentYear"></span>
+    Santa Clara Gardens · Proyecto académico de Jhonnatan Salazar.
+   </div>
+  </footer>
+  <button aria-label="Volver arriba" class="back-to-top" id="backToTop">
+   ↑
+  </button>
+  <script src="../js/jquery.min.js"></script>
+  <script src="../js/datos.js"></script>
+  <script src="../js/main.js"></script>
+ </body>
+</html>
